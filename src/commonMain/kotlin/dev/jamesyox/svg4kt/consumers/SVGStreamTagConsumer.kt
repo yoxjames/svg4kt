@@ -89,6 +89,7 @@ public class SVGStreamTagConsumer<T : Appendable>(
             }
             if (isPrettyPrint) {
                 content
+                    .escapeXML()
                     .lines()
                     .joinToString(separator = "\n") { "${indented(level)}$it" }
                     .also { append(it) }
@@ -119,6 +120,18 @@ public class SVGStreamTagConsumer<T : Appendable>(
     }
 
     override fun output(): T = appendable
+
+    private fun String.escapeXML(): String =
+        map {
+            when (it) {
+                '&' -> "&amp;"
+                '<' -> "&lt;"
+                '>' -> "&gt;"
+                '"' -> "&quot;"
+                '\'' -> "&apos;"
+                else -> it
+            }
+        }.joinToString(separator = "")
 }
 
 public inline fun <T : Appendable> T.appendSVG(

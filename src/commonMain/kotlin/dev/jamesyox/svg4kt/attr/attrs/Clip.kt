@@ -19,4 +19,4 @@
 
 package dev.jamesyox.svg4kt.attr.attrs
 
-// PLACEHOLDER AS THIS ID DEPRECATED
+// PLACEHOLDER AS THIS IS DEPRECATED

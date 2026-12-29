@@ -44,9 +44,9 @@ public data object Use :
 }
 
 /**
- * The <use> element takes nodes from within an SVG document, and duplicates them somewhere else.
+ * The `<use>` element takes nodes from within an SVG document, and duplicates them somewhere else.
  * The effect is the same as if the nodes were deeply cloned into a non-exposed DOM,
- * then pasted where the <use> element is, much like cloned `<template>` elements.
+ * then pasted where the `<use>` element is, much like cloned `<template>` elements.
  */
 @IgnorableReturnValue
 context(_: TagConsumer<T>, _: ElementContainer.Use)

@@ -61,7 +61,7 @@ public enum class Decoding(
     Sync("sync"),
 
     /**
-     * Decode the image synchronously for atomic presentation with other content.
+     * Decode the image asynchronously, after rendering and presenting the other content.
      */
     Async("async"),
 

@@ -46,8 +46,8 @@ public var viewBox: ViewBox
  *
  * @param minX: The smallest X coordinates that the view box may have (the origin X coordinate of the view box)
  * @param minY: The smallest Y coordinates that the view box may have (the origin Y coordinate of the view box)
- * @height: The height of the view box (size)
  * @width: The width of the view box (size).
+ * @height: The height of the view box (size)
  */
 public class ViewBox(
     minX: Number,

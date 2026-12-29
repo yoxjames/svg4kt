@@ -36,7 +36,7 @@ context(
     ac: AttributeConsumer,
     _: AttributeContainer.WritingMode
 )
-public var whiteSpace: WhiteSpace
+public var writingMode: WritingMode
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {

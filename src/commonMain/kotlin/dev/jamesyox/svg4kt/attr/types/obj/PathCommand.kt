@@ -54,7 +54,7 @@ internal sealed interface PathCommand : SvgAttributeType {
         dx: Number,
         dy: Number,
     ) : PathCommand {
-        override val svgString: String = "C $dx1 $dy1 $dx2 $dy2 $dx $dy"
+        override val svgString: String = "c $dx1 $dy1 $dx2 $dy2 $dx $dy"
     }
 
     class H(
@@ -107,11 +107,11 @@ internal sealed interface PathCommand : SvgAttributeType {
 
     class Q(
         x1: Number,
-        x2: Number,
+        y1: Number,
         x: Number,
         y: Number,
     ) : PathCommand {
-        override val svgString: String = "Q $x1 $x2 $x $y"
+        override val svgString: String = "Q $x1 $y1 $x $y"
     }
 
     data object Z : PathCommand, ConstantSvgAttributeType("Z")

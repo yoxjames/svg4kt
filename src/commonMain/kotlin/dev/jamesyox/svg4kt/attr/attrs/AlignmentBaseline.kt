@@ -77,8 +77,7 @@ public enum class AlignmentBaseline(
     TextBeforeEdge("text-before-edge"),
 
     /**
-     * The alignment-point of the object being aligned is aligned with the "text-before-edge" baseline of the parent
-     * text content element.
+     * Aligns the vertical midpoint of the box with the baseline of the parent box plus half the x-height of the parent.
      */
     Middle("middle"),
 
@@ -93,6 +92,11 @@ public enum class AlignmentBaseline(
      */
     @Deprecated("Deprecated web standard")
     AfterEdge("after-edge"),
+
+    /**
+     * Matches the top of the box to the top of the parent's content area.
+     */
+    TextTop("text-top"),
 
     /**
      * The alignment-point of the object being aligned is aligned with the "text-after-edge" baseline of the parent text

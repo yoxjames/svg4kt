@@ -26,8 +26,17 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The filter attribute specifies the filter effects defined by the <filter> element that shall be applied to its
- * element.
+ * The `in` attribute identifies input for the given filter primitive.
+ *
+ * The value can be either one of the six keywords defined below, or a string which matches a previous [result]
+ * attribute value within the same [dev.jamesyox.svg4kt.attr.AttributeContainer.Filter] element. If no value is
+ * provided and this is the first filter primitive, then this filter primitive will use
+ * [dev.jamesyox.svg4kt.attr.attrs.In.SourceGraphic] as its input. If no value is provided and this is a subsequent
+ * filter primitive, then this filter primitive will use the result from the previous filter primitive as its input.
+ *
+ * If the value for result appears multiple times within a given [dev.jamesyox.svg4kt.attr.AttributeContainer.Filter]
+ * element, then a reference to that result will use the closest preceding filter primitive with the given value for
+ * attribute result.
  */
 context(
     ac: AttributeConsumer,

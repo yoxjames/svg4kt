@@ -100,6 +100,7 @@ context(
     _: FeMorphology
 )
 public var operator: MorphOperator
+    @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
         ac["operator"] = value.svgString

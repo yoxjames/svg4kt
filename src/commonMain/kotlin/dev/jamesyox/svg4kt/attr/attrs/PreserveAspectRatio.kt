@@ -51,10 +51,15 @@ public var preserveAspectRatio: PreserveAspectRatio
  * [ScaleValue.Meet] is the default value
  */
 public class PreserveAspectRatio(
-    alignment: AlignmentValue,
-    scale: ScaleValue? = null,
+    private val alignment: AlignmentValue,
+    private val scale: ScaleValue? = null,
 ) : SvgAttributeType {
-    override val svgString: String = "${alignment.svgString} ${scale?.svgString.orEmpty()}"
+    override val svgString: String get() {
+        return when (scale) {
+            null -> alignment.svgString
+            else -> "${alignment.svgString} ${scale.svgString}"
+        }
+    }
 }
 
 public enum class AlignmentValue(

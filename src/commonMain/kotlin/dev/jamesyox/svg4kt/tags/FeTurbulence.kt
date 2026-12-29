@@ -23,14 +23,14 @@ import dev.jamesyox.svg4kt.TagConsumer
 import dev.jamesyox.svg4kt.attr.AttributeConsumer
 import dev.jamesyox.svg4kt.attr.AttributeContainer
 import dev.jamesyox.svg4kt.consumeTag
-import dev.jamesyox.svg4kt.tags.categories.category.LightSourceElement
+import dev.jamesyox.svg4kt.tags.categories.category.FilterPrimitiveElement
 import dev.jamesyox.svg4kt.tags.categories.container.ElementContainer
 import kotlin.contracts.InvocationKind
 import kotlin.contracts.contract
 
 public data object FeTurbulence :
     SvgTag,
-    LightSourceElement,
+    FilterPrimitiveElement,
     ElementContainer.Animate,
     ElementContainer.Set,
     AttributeContainer.BaseFrequency,
@@ -51,7 +51,7 @@ public data object FeTurbulence :
  * subregion.
  *
  * Like other filter primitives, it handles color components in the linearRGB color space by default.
- * ou can use [dev.jamesyox.svg4kt.attr.attrs.colorInterpolationFilters] to use sRGB instead.
+ * You can use [dev.jamesyox.svg4kt.attr.attrs.colorInterpolationFilters] to use sRGB instead.
  */
 @IgnorableReturnValue
 context(_: TagConsumer<T>, _: ElementContainer.FeTurbulence)

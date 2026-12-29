@@ -42,6 +42,22 @@ public var cursor: Cursor
         ac["cursor"] = value
     }
 
+/**
+ * The `cursor` attribute specifies the mouse cursor displayed when the mouse pointer is over an element.
+ *
+ * This is a convenience function for:
+ * ```
+ * cursor = Cursor.Specify(listOf(...))
+ * ```
+ */
+context(
+    ac: AttributeConsumer,
+    _: AttributeContainer.Cursor
+)
+public fun cursor(vararg cursorTypes: CursorType) {
+    cursor = Cursor.Specify(cursorTypes.toList())
+}
+
 // TODO: Poor Docs
 public sealed interface Cursor : SvgAttributeType {
     public data object Inherit : Cursor, ConstantSvgAttributeType("inherit")
@@ -50,8 +66,6 @@ public sealed interface Cursor : SvgAttributeType {
         cursors: List<CursorType>,
     ) : WrappedListSvgAttributeType(separator = " ", cursors),
         Cursor
-
-    public fun Specify(cursor: CursorType): Specify = Specify(listOf(cursor))
 }
 
 // TODO: Poor Docs

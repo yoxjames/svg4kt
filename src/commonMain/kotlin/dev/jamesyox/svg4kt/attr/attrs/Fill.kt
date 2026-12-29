@@ -30,7 +30,9 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  */
 context(
     ac: AttributeConsumer,
@@ -44,10 +46,13 @@ public var fill: SvgPaint
     }
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  *
+ * Convenience function equivalent to:
  * ```kotlin
- * stroke = SvgPaint.Color(color)
+ * fill = SvgPaint.Color(color)
  * ```
  */
 context(
@@ -59,10 +64,13 @@ public fun fill(color: SvgColor) {
 }
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  *
+ * Convenience function equivalent to:
  * ```kotlin
- * stroke = SvgPaint.Color(url)
+ * fill = SvgPaint.Color(url)
  * ```
  */
 context(
@@ -74,9 +82,14 @@ public fun fill(url: Url) {
 }
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  *
- * Convenience method to set [fill] to a [SvgUrl] representing an id. For example: `id = url(#myId)`
+ * Convenience function equivalent to:
+ * ```kotlin
+ * fill = SvgPaint.Url(id.asUrl())
+ * ```
  */
 context(
     ac: AttributeConsumer,
@@ -87,9 +100,9 @@ public fun fill(id: SvgId) {
 }
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element.
- *
- * Used for unsafe so takes string as there's two types used for [fill]: [SvgPaint] and [FinalState]
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  */
 context(
     ac: AttributeConsumer,
@@ -103,10 +116,13 @@ public var fill: String
     }
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  *
+ * Convenience functional equivalent to:
  * ```kotlin
- * stroke = SvgPaint.Color(color)
+ * fill = SvgPaint.Color(color)
  * ```
  */
 context(
@@ -118,10 +134,12 @@ public fun fill(color: SvgColor) {
 }
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  *
  * ```kotlin
- * stroke = SvgPaint.Color(url)
+ * fill = SvgPaint.Color(url)
  * ```
  */
 context(
@@ -133,7 +151,9 @@ public fun fill(url: Url) {
 }
 
 /**
- * Defines the color (or any SVG paint servers like gradients or patterns) used to paint the element
+ * The `fill` attribute has two different meanings. For shapes and text it's a presentation attribute that
+ * defines the color (or any SVG paint servers like gradients or patterns) used to paint the element;
+ * for animation it defines the final state of the animation.
  *
  * Convenience method to set [fill] to a [Url] representing an id. For example: `id = url(#myId)`
  */

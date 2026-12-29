@@ -69,7 +69,7 @@ public data object Mask :
 
 /**
  * The `<mask>` SVG element defines a mask for compositing the current object into the background.
- * A mask is used/referenced using the [dev.jamesyox.svg4kt.attr.attrs.mask] property and CSS `mask-image` property
+ * A mask is used/referenced using the [dev.jamesyox.svg4kt.attr.attrs.mask] property and CSS `mask-image` property.
  */
 @IgnorableReturnValue
 context(_: TagConsumer<T>, _: ElementContainer.Mask)

@@ -50,7 +50,9 @@ class TSpanTest {
                     y="30"
                     class="small">
                     You are
-                    <tspan>not</tspan>
+                    <tspan>
+                        not
+                    </tspan>
                     a banana!
                 </text>
             </svg>
@@ -76,12 +78,11 @@ class TSpanTest {
                         x = listOf(10.none)
                         y = listOf(30.none)
                         `class` = "small"
-                        +
-                            """
-                            You are
-                            <tspan>not</tspan>
-                            a banana!
-                            """.trimIndent()
+                        +"You are"
+                        tspan {
+                            +"not"
+                        }
+                        +"a banana!"
                     }
                 }
             }

@@ -57,6 +57,7 @@ context(
     _: FeColorMatrix
 )
 public var values: List<Number>
+    @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
         ac["values"] = value.svgString(" ")

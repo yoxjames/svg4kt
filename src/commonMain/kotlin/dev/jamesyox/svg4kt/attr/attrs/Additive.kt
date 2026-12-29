@@ -20,6 +20,7 @@ package dev.jamesyox.svg4kt.attr.attrs
 import dev.jamesyox.svg4kt.attr.AttributeConsumer
 import dev.jamesyox.svg4kt.attr.AttributeContainer
 import dev.jamesyox.svg4kt.attr.SvgAttributeType
+import dev.jamesyox.svg4kt.attr.set
 import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
@@ -37,7 +38,7 @@ public var additive: Additive
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
-        ac["additive"] = value.svgString
+        ac["additive"] = value
     }
 
 public enum class Additive(

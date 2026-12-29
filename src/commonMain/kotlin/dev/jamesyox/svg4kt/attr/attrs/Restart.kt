@@ -31,7 +31,7 @@ context(
     ac: AttributeConsumer,
     _: AttributeContainer.Restart
 )
-public var restart: RepeatDur
+public var restart: Restart
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {

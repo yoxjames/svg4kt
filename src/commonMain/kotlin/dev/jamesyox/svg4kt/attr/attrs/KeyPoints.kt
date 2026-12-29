@@ -24,7 +24,8 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The `keyPoints` attribute indicates the simple duration of an animation.
+ * The `keyPoints` attribute indicates, in the range `0..1`, how far the object is along the path for each associated
+ * value in [keyTimes].
  *
  * This value defines a semicolon-separated list of floating point values between 0 and 1 and indicates how far
  * along the motion path the object shall move at the moment in time specified by corresponding keyTimes value.

@@ -24,7 +24,7 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The pointsAtX attribute represents the y location in the coordinate system established by
+ * The `pointsAtY` attribute represents the y location in the coordinate system established by
  * attribute [primitiveUnits] on the [dev.jamesyox.svg4kt.tags.Filter] element of the point at which the light source
  * is pointing.
  */

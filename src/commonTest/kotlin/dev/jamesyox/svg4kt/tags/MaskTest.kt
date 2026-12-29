@@ -111,8 +111,8 @@ class MaskTest {
                                 M(10, 35)
                                 A(rx = 20, ry = 20, angle = 0, largeArcFlag = false, sweepFlag = true, x = 50, y = 35)
                                 A(rx = 20, ry = 20, angle = 0, largeArcFlag = false, sweepFlag = true, x = 90, y = 35)
-                                Q(x1 = 90, x2 = 65, x = 50, y = 95)
-                                Q(x1 = 10, x2 = 65, x = 10, y = 35)
+                                Q(x1 = 90, y1 = 65, x = 50, y = 95)
+                                Q(x1 = 10, y1 = 65, x = 10, y = 35)
                                 Z
                             }
                             fill(SvgColor.Black)

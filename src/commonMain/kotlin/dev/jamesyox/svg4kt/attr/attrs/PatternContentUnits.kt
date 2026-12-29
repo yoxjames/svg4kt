@@ -20,7 +20,7 @@ package dev.jamesyox.svg4kt.attr.attrs
 import dev.jamesyox.svg4kt.attr.AttributeConsumer
 import dev.jamesyox.svg4kt.attr.AttributeContainer
 import dev.jamesyox.svg4kt.attr.SvgAttributeType
-import dev.jamesyox.svg4kt.attr.svgString
+import dev.jamesyox.svg4kt.attr.set
 import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
@@ -31,11 +31,11 @@ context(
     ac: AttributeConsumer,
     _: AttributeContainer.PatternContentUnits
 )
-public var patternContentUnits: Number
+public var patternContentUnits: PatternContentUnits
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
-        ac["patternContentUnits"] = value.svgString
+        ac["patternContentUnits"] = value
     }
 
 public enum class PatternContentUnits(

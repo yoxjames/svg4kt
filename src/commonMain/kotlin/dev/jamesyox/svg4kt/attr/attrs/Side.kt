@@ -36,7 +36,7 @@ public var side: Side
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
-        ac["slide"] = value
+        ac["side"] = value
     }
 
 @Deprecated("Not supported in most browsers")

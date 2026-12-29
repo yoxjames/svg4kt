@@ -42,7 +42,7 @@ public var paintOrder: PaintOrder
 
 public sealed interface PaintOrder : SvgAttributeType {
     /**
-     & This value indicates that the `fill` will be painted first, then the `stroke`, and finally the `marker`s.
+     * This value indicates that the `fill` will be painted first, then the `stroke`, and finally the `marker`s.
      */
     public data object Normal : PaintOrder, ConstantSvgAttributeType("normal")
 

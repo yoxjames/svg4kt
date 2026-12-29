@@ -78,5 +78,5 @@ public sealed interface ClipPath : SvgAttributeType {
     ) : WrappedSvgAttributeType(value),
         ClipPath
 
-    public data object None : ConstantSvgAttributeType("none")
+    public data object None : ClipPath, ConstantSvgAttributeType("none")
 }

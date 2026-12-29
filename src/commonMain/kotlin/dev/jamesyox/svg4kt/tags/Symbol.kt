@@ -79,7 +79,7 @@ public data object Symbol :
  * and thus promote accessibility.
  */
 @IgnorableReturnValue
-context(_: TagConsumer<T>, _: ElementContainer.Switch)
+context(_: TagConsumer<T>, _: ElementContainer.Symbol)
 public fun <T> symbol(content: context(AttributeConsumer, @SvgTagDSL Symbol) () -> Unit): T {
     contract {
         callsInPlace(content, InvocationKind.EXACTLY_ONCE)

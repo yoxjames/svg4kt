@@ -30,7 +30,7 @@ import dev.jamesyox.svg4kt.tags.Symbol
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * For [Marker], `refX` defines the x coordinate of the marker's reference point, which is to be placed exactly
+ * For [Marker], `refY` defines the `y` coordinate of the marker's reference point, which is to be placed exactly
  * at the marker's position on the shape.
  *
  * For [Symbol], `refY` defines the `y` coordinate of the symbol, which is defined by the cumulative effect of the
@@ -91,5 +91,5 @@ public var refY: RefY
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
-        ac["refX"] = value
+        ac["refY"] = value
     }

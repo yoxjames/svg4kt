@@ -82,8 +82,8 @@ class ClipPathTest {
                             M(10, 30)
                             A(rx = 20, ry = 20, angle = 0, largeArcFlag = false, sweepFlag = true, x = 50, y = 30)
                             A(rx = 20, ry = 20, angle = 0, largeArcFlag = false, sweepFlag = true, x = 90, y = 30)
-                            Q(x1 = 90, x2 = 60, x = 50, y = 90)
-                            Q(x1 = 10, x2 = 60, x = 10, y = 30)
+                            Q(x1 = 90, y1 = 60, x = 50, y = 90)
+                            Q(x1 = 10, y1 = 60, x = 10, y = 30)
                             Z
                         }
                     }

@@ -44,7 +44,7 @@ public sealed interface AngleValue : SvgAttributeType {
         AngleValue
 }
 
-public val Number.deg: AngleValue get() = AngleValue.Deg(this)
-public val Number.grad: AngleValue get() = AngleValue.Grad(this)
-public val Number.rad: AngleValue get() = AngleValue.Rad(this)
-public val Number.turn: AngleValue get() = AngleValue.Turn(this)
+public inline val Number.deg: AngleValue get() = AngleValue.Deg(this)
+public inline val Number.grad: AngleValue get() = AngleValue.Grad(this)
+public inline val Number.rad: AngleValue get() = AngleValue.Rad(this)
+public inline val Number.turn: AngleValue get() = AngleValue.Turn(this)

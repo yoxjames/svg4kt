@@ -306,7 +306,7 @@ public sealed class Length(
 }
 
 public class Pct(
-    public val value: Number,
+    value: Number,
 ) : SvgAttributeType,
     LengthOrPercentage {
     override val svgString: String = "${value.svgString}%"

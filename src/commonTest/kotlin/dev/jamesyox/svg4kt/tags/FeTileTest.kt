@@ -44,7 +44,7 @@ class FeTileTest {
                 width="200"
                 height="200">
                 <title>
-                    Tiling an MDN logo with the Mozilla mascot's head that is on the logo
+                    Tiling an MDN logo with the Mozilla mascot&apos;s head that is on the logo
                 </title>
                 <defs>
                     <filter

@@ -41,7 +41,7 @@ public var fontWeight: FontWeight
         ac["font-weight"] = value
     }
 
-public interface FontWeight : SvgAttributeType {
+public sealed interface FontWeight : SvgAttributeType {
     /**
      * Normal font weight. Same as 400.
      */

@@ -20,7 +20,6 @@ package dev.jamesyox.svg4kt.attr
 public class InMemoryAttributeConsumer : AttributeConsumer {
     private val _attributesMap: MutableMap<String, String> = mutableMapOf()
     public override val attributesMap: Map<String, String> get() = _attributesMap.toMap()
-    // HTML
 
     override operator fun set(
         key: String,

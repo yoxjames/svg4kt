@@ -62,7 +62,7 @@ public data object FeDiffuseLighting :
  * You can use [dev.jamesyox.svg4kt.attr.attrs.colorInterpolationFilters] to use sRGB instead.
  */
 @IgnorableReturnValue
-context(_: TagConsumer<T>, _: ElementContainer.FeColorMatrix)
+context(_: TagConsumer<T>, _: ElementContainer.FeDiffuseLighting)
 public fun <T> feDiffuseLighting(content: context(AttributeConsumer, @SvgTagDSL FeDiffuseLighting) () -> Unit): T {
     contract {
         callsInPlace(content, InvocationKind.EXACTLY_ONCE)

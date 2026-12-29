@@ -28,6 +28,7 @@ import dev.jamesyox.svg4kt.tags.circle
 import dev.jamesyox.svg4kt.tags.desc
 import dev.jamesyox.svg4kt.tags.svg
 import kotlin.test.Test
+import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
 
 class SVGStreamTagConsumerTest {
@@ -64,5 +65,41 @@ class SVGStreamTagConsumerTest {
                 }
             }
         }
+    }
+
+    @Test
+    fun testXMLEscaping() {
+        val expected =
+            """
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 10 10">
+                <circle
+                    cx="5"
+                    cy="5"
+                    r="4">
+                    <desc>
+                        I&apos;m a circle inside of a &lt;svg&gt;
+                    </desc>
+                </circle>
+            </svg>
+            """.trimIndent()
+
+        val actual =
+            svgString(isPrettyPrint = true) {
+                svg {
+                    viewBox = ViewBox(0, 0, 10, 10)
+                    circle {
+                        cx = 5.none
+                        cy = 5.none
+                        r = 4.none
+                        // Insert valid XML into the string
+                        desc {
+                            +("I'm a circle inside of a <svg>")
+                        }
+                    }
+                }
+            }
+        assertEquals(expected, actual)
     }
 }

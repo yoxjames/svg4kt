@@ -44,8 +44,7 @@ public enum class AttributeType(
     override val svgString: String,
 ) : SvgAttributeType {
     /**
-     * The attributeName attribute indicates the name of the CSS property or attribute of the target element that is
-     * going to be changed during an animation.
+     * This value specifies that the value of attributeName is the name of a CSS property defined as animatable.
      */
     CSS("CSS"),
 

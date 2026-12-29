@@ -28,10 +28,8 @@ import dev.jamesyox.svg4kt.tags.Tspan
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- *
- *
- * For <feDropShadow>, dy defines the y offset of the dropped shadow. The unit used to resolve the value of the
- * attribute is set by the primitiveUnits attribute of the <filter> element.
+ * For [FeDropShadow], [dy] defines the y offset of the dropped shadow. The unit used to resolve the value of the
+ * attribute is set by the [primitiveUnits] attribute of the [dev.jamesyox.svg4kt.tags.Filter] element.
  */
 context(
     ac: AttributeConsumer,
@@ -45,8 +43,8 @@ public var dy: Number
     }
 
 /**
- * For <feOffset>, dy defines the y offset of the filter input graphic. The unit used to resolve the value of the
- * attribute is set by the primitiveUnits attribute of the <filter> element.
+ * For [FeOffset], [dy] defines the y offset of the filter input graphic. The unit used to resolve the value of the
+ * attribute is set by the [primitiveUnits] attribute of the [dev.jamesyox.svg4kt.tags.Filter] element.
  */
 context(
     ac: AttributeConsumer,
@@ -60,7 +58,7 @@ public var dy: Number
     }
 
 /**
- * For <text>, if it contains a single value, dy defines a shift along the y-axis for all glyphs.
+ * For [Text], if it contains a single value, [dy] defines a shift along the y-axis for all glyphs.
  *
  * If there are multiple values, dy defines a shift along the y-axis for each individual glyph relative to the preceding
  * glyph. If there are less values than glyphs, the remaining glyphs use a value of 0. If there are more values than
@@ -78,9 +76,9 @@ public var dy: LengthOrPercentage
     }
 
 /**
- * For <tspan>, if it contains a single value, dy defines a shift along the y-axis for all alternate glyph.
+ * For [Tspan], if it contains a single value, [dy] defines a shift along the y-axis for all alternate glyph.
  *
- * If there are multiple values, dy defines a shift along the y-axis for each individual glyph relative to the preceding
+ * If there are multiple values, [dy] defines a shift along the y-axis for each individual glyph relative to the preceding
  * glyph. If there are less values than glyphs, the remaining glyphs use a value of 0. If there are more values than
  * glyphs, extra values are ignored.
  */

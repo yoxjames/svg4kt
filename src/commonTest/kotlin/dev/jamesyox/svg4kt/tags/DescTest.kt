@@ -41,7 +41,7 @@ class DescTest {
                     cy="5"
                     r="4">
                     <desc>
-                        I'm a circle and that description is here to demonstrate how I can be described.
+                        I&apos;m a circle and that description is here to demonstrate how I can be described.
                     </desc>
                 </circle>
             </svg>

@@ -33,7 +33,7 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 @Deprecated("Not available in all browsers. Currently not available in Firefox (as of Jan 10 2026)")
 context(
     ac: AttributeConsumer,
-    _: AttributeContainer.Azimuth
+    _: AttributeContainer.BaselineShift
 )
 public var baselineShift: BaselineShift
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
@@ -49,7 +49,7 @@ public var baselineShift: BaselineShift
 @Deprecated("Not available in all browsers. Currently not available in Firefox (as of Jan 10 2026)")
 context(
     ac: AttributeConsumer,
-    _: AttributeContainer.Azimuth
+    _: AttributeContainer.BaselineShift
 )
 public fun baselineShift(lengthOrPercentage: LengthOrPercentage) {
     baselineShift = BaselineShift.Value(lengthOrPercentage)

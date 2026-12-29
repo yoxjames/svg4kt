@@ -19,45 +19,24 @@ package dev.jamesyox.svg4kt.attr.attrs
 
 import dev.jamesyox.svg4kt.attr.AttributeConsumer
 import dev.jamesyox.svg4kt.attr.AttributeContainer
-import dev.jamesyox.svg4kt.attr.SvgAttributeType
 import dev.jamesyox.svg4kt.attr.svgString
 import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The `keySplines` attribute defines a set of Bézier curve control points associated with the keyTimes list,
- * defining a cubic Bézier function that controls interval pacing.
+ * The `keyTimes` attribute represents a list of time values used to control the pacing of the animation.
  *
- * This attribute is ignored unless the calcMode attribute is set to spline.
- *
- * If there are any errors in the keySplines specification (bad values, too many or too few values), the
- * animation will not occur.
+ * Each time in the list corresponds to a value in the values attribute list, and defines when the value is used in the
+ * animation. Each time value in the `keyTimes` list is specified as a floating point value between 0 and 1 (inclusive),
+ * representing a proportional offset into the duration of the animation element.
  */
 context(
     ac: AttributeConsumer,
-    _: AttributeContainer.KeySplines
+    _: AttributeContainer.KeyTimes
 )
-public var keySplines: List<ControlPoint>
+public var keyTimes: List<Number>
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
-        ac["keySplines"] = value.svgString(";")
+        ac["keyTimes"] = value.svgString(";")
     }
-
-/**
- *
- * Each control point description is a set of four values: x1 y1 x2 y2, describing the Bézier control points
- * for one time segment. The keyTimes values that define the associated segment are the Bézier "anchor points",
- * and the keySplines values are the control points. Thus, there must be one fewer sets of control points than
- * there are keyTimes.
- *
- * The values of `x1` `y1` `x2` `y2` must all be in the range 0 to 1.
- */
-public class ControlPoint(
-    x1: Number,
-    y1: Number,
-    x2: Number,
-    y2: Number,
-) : SvgAttributeType {
-    override val svgString: String = "$x1 $y1 $x2 $y2"
-}

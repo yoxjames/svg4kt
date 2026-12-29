@@ -27,5 +27,6 @@ public class NumberOptionalNumber(
     optionalNumber: Number?,
 ) : SvgAttributeType {
     public constructor(number: Number) : this(number, null)
+
     override val svgString: String = "$number" + (optionalNumber?.let { ", $it" } ?: "")
 }

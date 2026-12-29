@@ -23,6 +23,7 @@ import dev.jamesyox.svg4kt.TagConsumer
 import dev.jamesyox.svg4kt.attr.AttributeConsumer
 import dev.jamesyox.svg4kt.attr.AttributeContainer
 import dev.jamesyox.svg4kt.consumeTag
+import dev.jamesyox.svg4kt.tags.categories.category.AnimationElement
 import dev.jamesyox.svg4kt.tags.categories.container.DescriptiveElementContainer
 import dev.jamesyox.svg4kt.tags.categories.container.ElementContainer
 import kotlin.contracts.InvocationKind
@@ -30,6 +31,7 @@ import kotlin.contracts.contract
 
 public data object AnimateTransform :
     SvgTag,
+    AnimationElement,
     DescriptiveElementContainer,
     AttributeContainer.Accumulate,
     AttributeContainer.Additive,

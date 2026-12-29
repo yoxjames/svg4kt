@@ -28,7 +28,7 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
  * The accumulate attribute controls whether or not an animation is cumulative.
  *
  * It is frequently useful for repeated animations to build upon the previous results,
- * accumulating with each iteration. This attribute said to the animation if the value
+ * accumulating with each iteration. This attribute says to the animation if the value
  * is added to the previous animated attribute's value on each iteration.
  */
 context(

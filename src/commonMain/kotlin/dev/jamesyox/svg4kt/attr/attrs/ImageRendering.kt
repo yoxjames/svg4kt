@@ -35,11 +35,11 @@ context(
     ac: AttributeConsumer,
     _: AttributeContainer.ImageRendering
 )
-public var imageRendering: FillRule
+public var imageRendering: ImageRendering
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
-        ac["filter"] = value
+        ac["image-rendering"] = value
     }
 
 public enum class ImageRendering(
@@ -52,8 +52,7 @@ public enum class ImageRendering(
     Auto("auto"),
 
     /**
-     * Indicates that the user agent shall make appropriate tradeoffs to balance speed and quality,
-     * but quality shall be given more importance than speed.
+     * Indicates that the user agent shall emphasize rendering speed over quality.
      */
     OptimizeSpeed("optimizeSpeed"),
 

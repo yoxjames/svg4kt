@@ -29,8 +29,6 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
  * The slope attribute is supported by children of the [dev.jamesyox.svg4kt.tags.FeComponentTransfer] filter primitive,
  * including the feFunc-RGBA transfer functions. When the type of a transfer function is linear, the slope defines
  * the slope of the linear function.
- *
- * You can use this attribute with the following SVG component transfer function elements when [type] = [Linear] is set:
  */
 context(
     ac: AttributeConsumer,

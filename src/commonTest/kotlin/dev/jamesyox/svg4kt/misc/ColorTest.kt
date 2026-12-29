@@ -72,6 +72,13 @@ class ColorTest {
     }
 
     @Test
+    fun testUnsafeColor() {
+        val actual = SvgColor.Unsafe("#000000").svgString
+        val expected = "#000000"
+        assertEquals(expected, actual)
+    }
+
+    @Test
     fun test() {
         assertEquals(0x111111, 0x00111111)
     }

@@ -40,7 +40,11 @@ public abstract class WrappedNumberSvgAttributeType(
     override val svgString: String = number.svgString
 }
 
-internal val Duration.svgString: String get() = toString()
+internal val Duration.svgString: String get() {
+    if (isInfinite()) return "indefinite"
+    val ms = inWholeMilliseconds
+    return if (ms.mod(1000L) == 0L) "${ms / 1000L}s" else "${ms / 1000.0}s"
+}
 
 public abstract class WrappedDurationSvgAttributeType(
     duration: Duration,

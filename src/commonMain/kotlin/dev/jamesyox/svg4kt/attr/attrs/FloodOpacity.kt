@@ -24,8 +24,7 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The filter attribute specifies the filter effects defined by the <filter> element that shall be applied to its
- * element.
+ * The `flood-opacity` attribute indicates the opacity value to use across the current filter primitive subregion.
  */
 context(
     ac: AttributeConsumer,

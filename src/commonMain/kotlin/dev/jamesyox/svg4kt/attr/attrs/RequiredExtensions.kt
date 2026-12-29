@@ -26,7 +26,14 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 // TODO: Weakly typed. Not sure if we really need to focus on this though.
 
 /**
- * The `repeatDur` attribute specifies the total duration for repeating an animation.
+ * The `requiredExtensions` SVG conditional processing attribute is a list of space-separated URL values each
+ * referencing a language extension. Language extensions are extended capabilities that go beyond those defined by
+ * standard browser specifications.
+
+The value is a space-separated list of URL references identifying the required extensions. If all of the named
+extensions in the list are supported by the user agent, the element is rendered as usual. If attribute is present
+but the value is an empty string, or if any of the extensions are not supported by the browser, the browser will
+skip the element, along with all its descendants, not rendering it.
  */
 context(
     ac: AttributeConsumer,
@@ -36,5 +43,5 @@ public var requiredExtensions: List<String>
     @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
-        ac["requiredExtensions"] = value.svgString(",")
+        ac["requiredExtensions"] = value.svgString(" ")
     }

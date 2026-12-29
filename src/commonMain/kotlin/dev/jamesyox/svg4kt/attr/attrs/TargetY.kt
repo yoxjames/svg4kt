@@ -24,9 +24,9 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The `targetX` attribute determines the positioning in horizontal direction of the convolution matrix relative to a
- * given target pixel in the input image. The leftmost column of the matrix is column number zero. The value must
- * be such that: `0 <= targetX < x` of order.
+ * The `targetY` attribute determines the positioning in vertical direction of the convolution matrix relative to
+ * a given target pixel in the input image. The topmost row of the matrix is row number zero. The value must be such
+ * that: `0 <= targetY < y` of [order].
  */
 context(
     ac: AttributeConsumer,

@@ -25,7 +25,8 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 // TODO: This is a string but I think that's fine?
 
 /**
- * The flood-color attribute indicates what color to use to flood the current filter primitive subregion.
+ * The `font-family` attribute indicates which font family will be used to render the text, specified as a prioritized
+ * list of font family names and/or generic family names.
  */
 context(
     ac: AttributeConsumer,

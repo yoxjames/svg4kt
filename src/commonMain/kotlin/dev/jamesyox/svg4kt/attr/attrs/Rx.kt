@@ -62,6 +62,7 @@ context(
     _: Rect
 )
 public var rx: LengthOrPercentage
+    @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
         ac["rx"] = value
@@ -75,6 +76,7 @@ context(
     _: AttributeContainer.Rx
 )
 public var rx: LengthOrPercentage
+    @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
         ac["rx"] = value

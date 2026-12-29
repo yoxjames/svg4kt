@@ -25,7 +25,7 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
  * The scale attribute defines the displacement scale factor to be used on a [dev.jamesyox.svg4kt.tags.FeDisplacementMap]
- * filter primitive.The amount is expressed in the coordinate system established by the primitiveUnits attribute
+ * filter primitive. The amount is expressed in the coordinate system established by the primitiveUnits attribute
  * on the [dev.jamesyox.svg4kt.tags.Filter] element.
  */
 context(

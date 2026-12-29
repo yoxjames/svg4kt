@@ -39,6 +39,7 @@ context(
     _: A
 )
 public var href: String
+    @Deprecated(SetOnlyPropertyError, level = DeprecationLevel.ERROR)
     get() = noGet()
     set(value) {
         ac["href"] = value

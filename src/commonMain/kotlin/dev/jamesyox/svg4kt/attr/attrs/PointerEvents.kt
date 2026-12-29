@@ -60,7 +60,7 @@ public enum class PointerEvents(
      * when e.g., a mouse cursor is over the interior (i.e., [fill]) of the element. The value of the [fill] property
      * does not affect event processing.
      */
-    VisibleFull("visibleFull"),
+    VisibleFill("visibleFill"),
 
     /**
      * SVG only. The element can only be the target of a pointer event when the [visibility] property is set to

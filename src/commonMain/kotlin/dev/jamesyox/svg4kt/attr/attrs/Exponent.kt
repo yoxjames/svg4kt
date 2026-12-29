@@ -24,7 +24,7 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The end attribute defines an end value for the animation that can constrain the active duration.
+ * The `exponent` attribute defines the exponent of the gamma function.
  */
 context(
     ac: AttributeConsumer,

@@ -54,7 +54,7 @@ public sealed interface Rotate : SvgAttributeType {
      * as it travels along the path. If the value is auto-reverse, it turns its left-hand side in the current
      * direction of motion.
      */
-    public data object AutoReverse : Rotate, ConstantSvgAttributeType("rotate-reverse")
+    public data object AutoReverse : Rotate, ConstantSvgAttributeType("auto-reverse")
 
     /**
      * Setting rotate's value to a number specifies a constant rotation, in degrees, that does not change with the

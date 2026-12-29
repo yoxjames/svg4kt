@@ -27,12 +27,14 @@ import dev.jamesyox.svg4kt.tags.categories.category.TextContentChildElement
 import dev.jamesyox.svg4kt.tags.categories.category.TextContentElement
 import dev.jamesyox.svg4kt.tags.categories.container.DescriptiveElementContainer
 import dev.jamesyox.svg4kt.tags.categories.container.ElementContainer
+import dev.jamesyox.svg4kt.tags.categories.container.TextContentContainer
 import kotlin.contracts.InvocationKind
 import kotlin.contracts.contract
 
 public data object Tspan :
     SvgTag,
     TextContentElement,
+    TextContentContainer,
     TextContentChildElement,
     DescriptiveElementContainer,
     ElementContainer.A,

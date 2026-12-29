@@ -28,13 +28,13 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
  * element.
  *
  * This value indicates the number of cells in each dimension for the kernel matrix. The values provided must be
- * [Int] greater than zero. Values that are not integers will be truncated, i.e., rounded to the closest integer value
+ * integer greater than zero. Values that are not integers will be truncated, i.e., rounded to the closest integer value
  * towards zero. The first number, indicates the number of columns in the matrix. The second number,
  * indicates the number of rows in the matrix. If no second number is not provided, it defaults to the first number.
  *
  * It is recommended that only small values (e.g., 3) be used; higher values may result in very high CPU overhead
  * and usually do not produce results that justify the impact on performance.
- * */
+ */
 context(
     ac: AttributeConsumer,
     _: AttributeContainer.Order

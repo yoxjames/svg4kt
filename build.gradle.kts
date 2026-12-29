@@ -89,7 +89,7 @@ kotlin {
         nodejs()
     }
     wasmWasi {
-        nodejs()
+        wasmtime()
     }
 
     // Native: https://kotlinlang.org/docs/native-target-support.html
@@ -101,7 +101,6 @@ kotlin {
     linuxX64()
     linuxArm64()
     watchosSimulatorArm64()
-    watchosArm32()
     watchosArm64()
     tvosSimulatorArm64()
     tvosArm64()

@@ -205,21 +205,21 @@ public fun Move(
 context(builder: PathBuilder)
 public fun Q(
     x1: Number,
-    x2: Number,
+    y1: Number,
     x: Number,
     y: Number,
 ) {
-    builder.add(PathCommand.Q(x1 = x1, x2 = x2, x = x, y = y))
+    builder.add(PathCommand.Q(x1 = x1, y1 = y1, x = x, y = y))
 }
 
 context(_: PathBuilder)
 public fun QuadraticBezierCurve(
     x1: Number,
-    x2: Number,
+    y1: Number,
     x: Number,
     y: Number,
 ) {
-    Q(x1 = x1, x2 = x2, x = x, y = y)
+    Q(x1 = x1, y1 = y1, x = x, y = y)
 }
 
 context(builder: PathBuilder)

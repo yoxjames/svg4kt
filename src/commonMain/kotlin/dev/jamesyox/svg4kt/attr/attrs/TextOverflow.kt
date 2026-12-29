@@ -60,5 +60,5 @@ public enum class TextOverflow(
      * If the text to be rendered overflows the wrapping area, the text is clipped and an ellipsis is rendered
      * such that it fits within the given area.
      */
-    Ellipses("ellipses"),
+    Ellipsis("ellipsis"),
 }

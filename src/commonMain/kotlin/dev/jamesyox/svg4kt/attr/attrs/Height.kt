@@ -25,8 +25,7 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * The filter attribute specifies the filter effects defined by the <filter> element that shall be applied to its
- * element.
+ * The `height` attribute defines the vertical length of an element in the user coordinate system.
  */
 context(
     ac: AttributeConsumer,

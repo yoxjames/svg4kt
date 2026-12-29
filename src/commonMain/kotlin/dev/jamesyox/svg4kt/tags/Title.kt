@@ -36,7 +36,7 @@ public data object Title :
 }
 
 /**
- *The `<title>` SVG element provides an accessible, short-text description of any SVG container element or graphics
+ * The `<title>` SVG element provides an accessible, short-text description of any SVG container element or graphics
  * element.
  *
  * Text in a `<title>` element is not rendered as part of the graphic, but browsers usually display it as a tooltip.

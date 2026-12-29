@@ -153,7 +153,7 @@ public var y: Length
     }
 
 /**
- * For [Rect], [y] defines the x coordinate of the upper left corner of the shape.
+ * For [Rect], [y] defines the y coordinate of the upper left corner of the shape.
  */
 context(
     ac: AttributeConsumer,
@@ -167,7 +167,7 @@ public var y: LengthOrPercentage
     }
 
 /**
- * For [Svg], [y] defines the x coordinate of the upper left corner of its viewport.
+ * For [Svg], [y] defines the y coordinate of the upper left corner of its viewport.
  */
 context(
     ac: AttributeConsumer,

@@ -41,7 +41,7 @@ public var y1: LengthOrPercentage
     }
 
 /**
- * For [LinearGradient], [y1] defines the x coordinate of the starting point of the _gradient vector_ used to map the
+ * For [LinearGradient], [y1] defines the y coordinate of the starting point of the _gradient vector_ used to map the
  * gradient stop values. The exact behavior of this attribute is influenced by the [gradientUnits] attributes
  */
 context(

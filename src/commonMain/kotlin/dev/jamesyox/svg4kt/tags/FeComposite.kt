@@ -49,7 +49,7 @@ public data object FeComposite :
 }
 
 /**
- * The <feComposite> SVG filter primitive performs the combination of two input images pixel-wise in image space
+ * The `<feComposite>` SVG filter primitive performs the combination of two input images pixel-wise in image space
  * using one of the Porter-Duff compositing operations: over, in, atop, out, xor, lighter, or arithmetic.
  *
  * Like other filter primitives, it handles color components in the linearRGB color space by default.

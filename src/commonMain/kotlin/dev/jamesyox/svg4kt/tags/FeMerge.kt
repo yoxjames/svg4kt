@@ -43,7 +43,7 @@ public data object FeMerge :
 /**
  * The `<feMerge>` SVG element allows filter effects to be applied concurrently instead of sequentially.
  * This is achieved by other filters storing their output via the result attribute and then accessing it in a
- * `[feMergeNode] child.
+ * [feMergeNode] child.
  *
  * Like other filter primitives, it handles color components in the linearRGB color space by default.
  * You can use [dev.jamesyox.svg4kt.attr.attrs.colorInterpolationFilters] to use sRGB instead.

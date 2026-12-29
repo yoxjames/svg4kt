@@ -24,6 +24,15 @@ import dev.jamesyox.svg4kt.attr.SvgAttributeType
  * Color type used for SVGs.
  */
 public interface SvgColor : SvgAttributeType {
+    public companion object {
+        /**
+         * Construct an unsafe color
+         * @param value: The value you want to insert for the color. Can be any string.
+         */
+        context(_: dev.jamesyox.svg4kt.meta.Unsafe)
+        public fun Unsafe(value: String): Unsafe = Unsafe(value)
+    }
+
     /**
      * RGB (RED, GREEN, BLUE). Outputted like `rgb($red, $green, $blue)` in SVG.
      */
@@ -50,7 +59,7 @@ public interface SvgColor : SvgAttributeType {
          * the following shows how to construct colors for common SVG/CSS syntax
          * ```
          * SvgColor.Hex.RGB(0xffffff) // SVG COLOR: #ffffff
-         * SvgColor.Hex.RGB(0x34ebe5) // SVG COLOR: #35ebe5
+         * SvgColor.Hex.RGB(0x35ebe5) // SVG COLOR: #35ebe5
          *
          */
         public class RGB(
@@ -105,13 +114,6 @@ public interface SvgColor : SvgAttributeType {
     ) : SvgColor {
         override val svgString: String = value
     }
-
-    /**
-     * Construct an unsafe color
-     * @param value: The value you want to insert for the color. Can be any string.
-     */
-    context(_: dev.jamesyox.svg4kt.meta.Unsafe)
-    public fun Unsafe(value: String): Unsafe = Unsafe(value)
 
     public data object AliceBlue : SvgColor, ConstantSvgAttributeType("aliceblue")
 

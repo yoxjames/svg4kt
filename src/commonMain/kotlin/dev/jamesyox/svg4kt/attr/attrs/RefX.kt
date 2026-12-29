@@ -72,7 +72,7 @@ public sealed interface RefX : SvgAttributeType {
      * Lengths are interpreted as being in the coordinate system of the marker contents, after application of the
      * [viewBox] and [preserveAspectRatio] attributes.
      *
-     * Percentage values are interpreted as being a percentage of the [viewBox] height.
+     * Percentage values are interpreted as being a percentage of the [viewBox] width.
      */
     public class Value(
         public val value: LengthOrPercentage,

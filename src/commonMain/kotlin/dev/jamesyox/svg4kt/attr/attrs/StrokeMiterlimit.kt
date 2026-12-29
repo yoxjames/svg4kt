@@ -24,7 +24,7 @@ import dev.jamesyox.svg4kt.meta.noGet
 import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
- * *The `stroke-miterlimit` attribute is a presentation attribute defining a limit on the ratio of the miter length to
+ * The `stroke-miterlimit` attribute is a presentation attribute defining a limit on the ratio of the miter length to
  * the [strokeWidth] used to draw a miter join. When the limit is exceeded,
  * the join is converted from a miter to a bevel.
  *
@@ -34,8 +34,6 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
  *
  * The ratio of miter length (distance between the outer tip and the inner corner of the miter)
  * to stroke-width is directly related to the angle (theta) between the segments in user space by the formula:
- *
- * `stroke-miterlimit=miterLengthstroke-width=1sin(θ2)`
  *
  * For example, a miter limit of 1.414 converts miters to bevels for theta less than 90 degrees,
  * a limit of 4.0 converts them for theta less than approximately 29 degrees, and a limit of 10.0 converts

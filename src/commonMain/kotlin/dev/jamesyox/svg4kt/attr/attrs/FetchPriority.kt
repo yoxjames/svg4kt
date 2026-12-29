@@ -50,7 +50,7 @@ public enum class FetchPriority(
     High("high"),
 
     /**
-     * Fetches the external resource at a high priority relative to other external resources.
+     * Fetches the external resource at a low priority relative to other external resources.
      */
     Low("low"),
 

@@ -26,7 +26,7 @@ import dev.jamesyox.svg4kt.util.SetOnlyPropertyError
 
 /**
  * The `yChannelSelector` attribute indicates which color channel from [in2] to use to
- * displace the pixels in [in] along the x-axis.
+ * displace the pixels in [in] along the y-axis.
  */
 context(
     ac: AttributeConsumer,
@@ -44,25 +44,25 @@ public enum class YChannelSelector(
 ) : SvgAttributeType {
     /**
      * This keyword specifies that the red color channel of the input image defined in [in2] will be used to
-     * displace the pixels of the input image defined in [in] along the x-axis.
+     * displace the pixels of the input image defined in [in] along the y-axis.
      */
     R("R"),
 
     /**
      * This keyword specifies that the green color channel of the input image defined in [in2] will be used to
-     * displace the pixels of the input image defined in [in] along the x-axis.
+     * displace the pixels of the input image defined in [in] along the y-axis.
      */
     G("G"),
 
     /**
      * This keyword specifies that the blue color channel of the input image defined in [in2] will be used to
-     * displace the pixels of the input image defined in [in] along the x-axis.
+     * displace the pixels of the input image defined in [in] along the y-axis.
      */
     B("B"),
 
     /**
      * This keyword specifies that the alpha channel of the input image defined in [in2] will be used to
-     * displace the pixels of the input image defined in [in] along the x-axis.
+     * displace the pixels of the input image defined in [in] along the y-axis.
      */
     A("A"),
 }

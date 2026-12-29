@@ -77,7 +77,7 @@ class ATest {
                             x = listOf(50.none)
                             y = listOf(90.none)
                             textAnchor = TextAnchor.Middle
-                            +"&lt;circle&gt;"
+                            +"<circle>"
                         }
                     }
                 }
