@@ -1,4 +1,4 @@
-## 0.3.0 (Not Yet Released)
+## 0.3.0
 Well this is awkward... This release fixes a _lot_ of bugs. See below for the full list. Some bugs have minor binary compatibility ramifications, so I am doing this as a minor version release. 
 ### Bugs Fixed
 * Strings passed as attribute values or as tag content is now XML escaped.
